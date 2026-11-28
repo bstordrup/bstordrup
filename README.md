@@ -33,16 +33,16 @@ I have been working with software development since I was hired in a Danish comp
 ### Recent activity
 
 <!--START_SECTION:activity-->
-1. ⭐ Starred [github/spec-kit](https://github.com/github/spec-kit)
-2. 🔎 Created PR in a private repository
-3. 🔀 Merged PR in a private repository
-4. 🗣 Commented on a review of PR in a private repository
-5. 🔎 Created PR in a private repository
-6. 🗣 Commented on a review of PR in a private repository
-7. 🔎 Created PR in a private repository
-8. 📥 Opened PR in a private repository
-9. 🔀 Merged PR in a private repository
-10. 📥 Opened PR in a private repository
+1. 📝 Committed to in a private repository
+2. ⭐ Starred [github/spec-kit](https://github.com/github/spec-kit)
+3. 🔎 Created PR in a private repository
+4. 🔀 Merged PR in a private repository
+5. 🗣 Commented on a review of PR in a private repository
+6. 🔎 Created PR in a private repository
+7. 🗣 Commented on a review of PR in a private repository
+8. 🔎 Created PR in a private repository
+9. 📥 Opened PR in a private repository
+10. 🔀 Merged PR in a private repository
 <!--END_SECTION:activity-->
 
 ### ✍️ Random Dev Quote
