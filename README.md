@@ -33,16 +33,16 @@ I have been working with software development since I was hired in a Danish comp
 ### Recent activity
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR in a private repository
-2. 🗣 Commented on PR in a private repository
-3. 📥 Opened PR in a private repository
-4. 🔎 Created PR in a private repository
-5. 📝 Committed to in a private repository
+1. 🔎 Created PR in a private repository
+2. 🔎 Created PR in a private repository
+3. ❌ Closed PR in a private repository
+4. 🗣 Commented on PR in a private repository
+5. 📥 Opened PR in a private repository
 6. 🔎 Created PR in a private repository
-7. 🔎 Updated PR in a private repository
+7. 📝 Committed to in a private repository
 8. 🔎 Created PR in a private repository
-9. 🎉 Created a new branch in a private repository
-10. 🗑️ Deleted a branch in a private repository
+9. 🔎 Updated PR in a private repository
+10. 🔎 Created PR in a private repository
 <!--END_SECTION:activity-->
 
 ### ✍️ Random Dev Quote
