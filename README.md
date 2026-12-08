@@ -33,16 +33,16 @@ I have been working with software development since I was hired in a Danish comp
 ### Recent activity
 
 <!--START_SECTION:activity-->
-1. 📝 Committed to in a private repository
-2. 🗑️ Deleted a branch in a private repository
-3. 🎉 Created a new branch in a private repository
-4. 🔀 Merged PR in a private repository
-5. 📥 Opened PR in a private repository
-6. 🎉 Created a new branch in a private repository
-7. 🎉 Created a new branch in a private repository
+1. 🎉 Created a new branch main in [benny-tordrup/feedback-relay](https://github.com/benny-tordrup/feedback-relay/tree/main)
+2. 📝 Committed to in a private repository
+3. 📝 Committed to in a private repository
+4. 📝 Committed to in a private repository
+5. ⭐ Starred [osogdata/theta](https://github.com/osogdata/theta)
+6. 📝 Committed to in a private repository
+7. 📝 Committed to in a private repository
 8. 📝 Committed to in a private repository
-9. 🔎 Created PR in a private repository
-10. 🔎 Created PR in a private repository
+9. 🗑️ Deleted a branch in a private repository
+10. 🎉 Created a new branch in a private repository
 <!--END_SECTION:activity-->
 
 ### ✍️ Random Dev Quote
