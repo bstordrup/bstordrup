@@ -33,16 +33,16 @@ I have been working with software development since I was hired in a Danish comp
 ### Recent activity
 
 <!--START_SECTION:activity-->
-1. 📥 Opened PR in a private repository
-2. 🗣 Commented on a review of PR in a private repository
-3. 🔎 Created PR in a private repository
-4. 🗣 Commented on a review of PR in a private repository
-5. 🔎 Created PR in a private repository
+1. 🎉 Created a new branch in a private repository
+2. 📝 Committed to in a private repository
+3. 🔀 Merged PR in a private repository
+4. 🚀 Published release markdownviewer-v0.5.1 in [benny-tordrup/releases](https://github.com/benny-tordrup/releases/releases/tag/markdownviewer-v0.5.1)
+5. ❌ Closed issue in a private repository
 6. 🔀 Merged PR in a private repository
-7. 📥 Opened PR in a private repository
-8. 🎉 Created a new branch in a private repository
-9. 📝 Committed to main in [benny-tordrup/releases](https://github.com/benny-tordrup/releases/commit/35bd52515472808e29b2a0d0c1a47cefbdad616e)
-10. 📝 Committed to in a private repository
+7. 📝 Committed to in a private repository
+8. 📝 Committed to in a private repository
+9. 🗣 Commented on a review of PR in a private repository
+10. 🗣 Commented on a review of PR in a private repository
 <!--END_SECTION:activity-->
 
 ### ✍️ Random Dev Quote
