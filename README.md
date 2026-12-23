@@ -40,8 +40,8 @@ I have been working with software development since I was hired in a Danish comp
 5. 🗣 Commented on a review of PR in a private repository
 6. 🗣 Commented on a review of PR in a private repository
 7. 🗣 Commented on a review of PR in a private repository
-8. 📝 Committed to in a private repository
-9. 📝 Committed to in a private repository
+8. 🗣 Commented on a review of PR in a private repository
+9. 🗣 Commented on a review of PR in a private repository
 10. 🗣 Commented on a review of PR in a private repository
 <!--END_SECTION:activity-->
 
