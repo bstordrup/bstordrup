@@ -33,15 +33,15 @@ I have been working with software development since I was hired in a Danish comp
 ### Recent activity
 
 <!--START_SECTION:activity-->
-1. 🔀 Merged PR in a private repository
-2. 🗣 Commented on PR in a private repository
-3. 🗣 Commented on PR in a private repository
-4. 📥 Opened PR in a private repository
-5. 📝 Committed to in a private repository
-6. 📝 Committed to in a private repository
-7. 🗑️ Deleted a branch in a private repository
+1. 🎉 Created a new branch in a private repository
+2. ⭐ Starred [localtonet/elio](https://github.com/localtonet/elio)
+3. 🔀 Merged PR in a private repository
+4. 🗣 Commented on PR in a private repository
+5. 🗣 Commented on PR in a private repository
+6. 📥 Opened PR in a private repository
+7. 📝 Committed to in a private repository
 8. 📝 Committed to in a private repository
-9. 🗣 Commented on issue in a private repository
+9. 🗑️ Deleted a branch in a private repository
 10. 📝 Committed to in a private repository
 <!--END_SECTION:activity-->
 
