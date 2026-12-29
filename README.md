@@ -42,7 +42,7 @@ I have been working with software development since I was hired in a Danish comp
 7. 🗣 Commented on a review of PR in a private repository
 8. 🔎 Created PR in a private repository
 9. 🗣 Commented on a review of PR in a private repository
-10. 🔎 Created PR in a private repository
+10. 🗣 Commented on a review of PR in a private repository
 <!--END_SECTION:activity-->
 
 ### ✍️ Random Dev Quote
